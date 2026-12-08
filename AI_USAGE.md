@@ -1,25 +1,23 @@
 # AI Improvement Record
 
 ## Original Development
-
-Explain how you developed the original version and describe any AI assistance used before the first required commit. AI use during this stage should be minimal.
+I created the original Pet Care Manager application with basic pet management features. AI assistance was minimal during the initial setup and development stage. 
 
 ## AI Tools Used
-
-List each AI tool used while improving the application.
+I used microsoft copilot to help.
 
 ## Improvements Requested
+medication tracking, improving input validation, fixing errors, and improving doumentation/presentation.
 
-Describe the important prompts or requests you gave the AI. Do not paste a complete chat transcript.
 
 ## Changes Accepted
+I added medication tracking with a CSV file, created search and delete function, and improved error handling using try/except statement. I tested each change in PyCharm to make sure it worked correctly.
 
-For each major accepted change, explain what changed, why you accepted it, and how you verified that you understood it.
 
 ## Changes Rejected or Revised
+Some suggestions required small modifications when errors occurred or when the code needed to better match the project requirements. All changes were reviewed and tested before being used.
 
-Describe any AI suggestion you rejected or modified and explain why.
 
 ## What I Learned
+I learned how to work with JSON and CSV files more, create more meaningful functions, use exception handling, and troubleshoot common Python errors. 
 
-Explain what you learned by reviewing and applying the AI-assisted improvements.
